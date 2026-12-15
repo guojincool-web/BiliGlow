@@ -1,0 +1,25 @@
+BiliGlow / 哔哩流光
+Copyright (C) 2026 BiliGlow contributors
+
+This project is an unofficial third-party client and is not affiliated with,
+authorized by, or endorsed by Bilibili or Shanghai Hode Information Technology
+Co., Ltd. Bilibili content, videos, bangumi, danmaku and comments belong to
+their respective rights holders.
+
+Third-party notices
+-------------------
+
+COUI-Kit (https://github.com/ItosEO/COUI-Kit)
+  ColorOS-style Jetpack Compose component and effect library.
+  Licensed under the Mozilla Public License 2.0.
+  Components and icons are used as a Maven dependency.
+
+Material Icons (https://fonts.google.com/icons)
+  Some media-specific vector icons (home, TV, play/pause, fullscreen, etc.) are
+  based on Material Icons and are licensed under the Apache License 2.0.
+
+Jetpack Compose, AndroidX, Media3 (ExoPlayer), OkHttp, Coil and ZXing
+  Licensed under their respective open-source licenses (Apache-2.0 and others).
+
+The app icon was drawn for this project. No artwork from Bilibili or from the
+official Bilibili app is included.
